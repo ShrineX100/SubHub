@@ -46,7 +46,7 @@ const categories = [
 
 const testimonials = [
   { name: '@crypto_king', platform: 'Telegram', date: 'March 2026', text: 'Lightning fast delivery. Paid in BTC, got my Adobe access in under 2 hours. Best service out there!', rating: 5 },
-  { name: '@dev_sarah', platform: 'Discord', date: 'February 2026', text: 'Been using SubVault for 6 months now. Crypto payments make it so easy. No credit card needed!', rating: 5 },
+  { name: '@dev_sarah', platform: 'Discord', date: 'February 2026', text: 'Been using SubHub for 6 months now. Crypto payments make it so easy. No credit card needed!', rating: 5 },
   { name: '@anon_buyer', platform: 'Telegram', date: 'January 2026', text: 'The prices are unbeatable. Got YouTube Premium for almost nothing. 100% legit.', rating: 5 },
   { name: '@tech_nomad', platform: 'Telegram', date: 'December 2025', text: 'Privacy-focused and reliable. Love that I can pay with USDT. No KYC hassle.', rating: 5 },
 ];
@@ -204,7 +204,7 @@ function Navbar() {
             <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center">
               <Lock className="w-4 h-4 text-white" />
             </div>
-            <span className="text-xl font-bold text-white">Sub<span className="gradient-text">Vault</span></span>
+            <span className="text-xl font-bold text-white">Sub<span className="gradient-text">Hub</span></span>
           </div>
 
           <div className="hidden md:flex items-center gap-8">
@@ -644,7 +644,7 @@ function Footer() {
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center">
                 <Lock className="w-4 h-4 text-white" />
               </div>
-              <span className="text-xl font-bold text-white">Sub<span className="gradient-text">Vault</span></span>
+              <span className="text-xl font-bold text-white">Sub<span className="gradient-text">Hub</span></span>
             </div>
             <p className="text-sm text-gray-500">
               Premium subscriptions at crypto prices. Privacy-first, worldwide delivery since 2021.
@@ -698,7 +698,7 @@ function Footer() {
           </div>
         </div>
         <div className="border-t border-white/5 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-xs text-gray-600">© 2026 SubVault. All rights reserved. Crypto payments only.</p>
+          <p className="text-xs text-gray-600">© 2026 SubHub. All rights reserved. Crypto payments only.</p>
           <div className="flex gap-4 text-xs text-gray-600">
             <a href="#" className="hover:text-gray-400 transition-colors">Terms of Service</a>
             <a href="#" className="hover:text-gray-400 transition-colors">Privacy Policy</a>
